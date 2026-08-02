@@ -1,0 +1,57 @@
+{
+  "total_steps": 4,
+  "total_time_ms": 1221,
+  "trajectory": [
+    {
+      "step": 1,
+      "node": "agent",
+      "input": "Порівняй погоду у Києві та Львові на 2 дні",
+      "output": "tool_calls: [{'name': 'get_weather', 'args': {'days': 2, 'city': 'Kyiv'}}, {'name': 'get_weather', 'args': {'days': 2, 'city': 'Lviv'}}]",
+      "tool_calls": [
+        {
+          "name": "get_weather",
+          "args": {
+            "days": 2,
+            "city": "Kyiv"
+          }
+        },
+        {
+          "name": "get_weather",
+          "args": {
+            "days": 2,
+            "city": "Lviv"
+          }
+        }
+      ],
+      "timestamp": "2026-08-02T22:53:54.994623+00:00",
+      "elapsed_ms": 556
+    },
+    {
+      "step": 1,
+      "node": "tools",
+      "input": "tool_call_id=rhYFyVgm",
+      "output": "Kyiv: 15°C, Хмарно (прогноз на 2 дн.)",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:53:54.998114+00:00",
+      "elapsed_ms": 560
+    },
+    {
+      "step": 1,
+      "node": "tools",
+      "input": "tool_call_id=vA34hbQO",
+      "output": "Lviv: 12°C, Дощ (прогноз на 2 дн.)",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:53:54.998135+00:00",
+      "elapsed_ms": 560
+    },
+    {
+      "step": 2,
+      "node": "agent",
+      "input": "Lviv: 12°C, Дощ (прогноз на 2 дн.)",
+      "output": "Ось прогноз погоди на найближчі 2 дні у Києві та Львові:\n\n* **Київ:** 15°C, хмарно.\n* **Львів:** 12°C, дощ (варто взяти парасольку!).",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:53:55.658864+00:00",
+      "elapsed_ms": 1220
+    }
+  ]
+}

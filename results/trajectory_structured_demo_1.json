@@ -1,0 +1,41 @@
+{
+  "total_steps": 3,
+  "total_time_ms": 1825,
+  "trajectory": [
+    {
+      "step": 1,
+      "node": "agent",
+      "input": "Яка погода у Львові на 2 дні?",
+      "output": "tool_calls: [{'name': 'get_weather', 'args': {'city': 'Lviv', 'days': 2}}]",
+      "tool_calls": [
+        {
+          "name": "get_weather",
+          "args": {
+            "city": "Lviv",
+            "days": 2
+          }
+        }
+      ],
+      "timestamp": "2026-08-02T23:33:40.142647+00:00",
+      "elapsed_ms": 657
+    },
+    {
+      "step": 1,
+      "node": "tools",
+      "input": "tool_call_id=D1aBHQNq",
+      "output": "Lviv: 12°C, Дощ (прогноз на 2 дн.)",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T23:33:40.145097+00:00",
+      "elapsed_ms": 660
+    },
+    {
+      "step": 2,
+      "node": "agent",
+      "input": "Lviv: 12°C, Дощ (прогноз на 2 дн.)",
+      "output": "У Львові на найближчі 2 дні очікується температура близько +12°C та дощ. Не забудьте взяти парасольку!",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T23:33:40.673660+00:00",
+      "elapsed_ms": 1188
+    }
+  ]
+}

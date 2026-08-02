@@ -1,0 +1,74 @@
+{
+  "total_steps": 5,
+  "total_time_ms": 2842,
+  "trajectory": [
+    {
+      "step": 1,
+      "node": "agent",
+      "input": "Сплануй подорож у Рим на 4 дні: яка там погода, що варто подивитися з історичних місць та який орієнтовний бюджет у форматі luxury?",
+      "output": "tool_calls: [{'name': 'get_weather', 'args': {'city': 'Rome', 'days': 4}}, {'name': 'find_attractions', 'args': {'category': 'history', 'city': 'Rome'}}, {'name': 'estimate_trip_budget', 'args': {'budget_level': 'luxury', 'days': 4, 'city': 'Rome'}}]",
+      "tool_calls": [
+        {
+          "name": "get_weather",
+          "args": {
+            "city": "Rome",
+            "days": 4
+          }
+        },
+        {
+          "name": "find_attractions",
+          "args": {
+            "category": "history",
+            "city": "Rome"
+          }
+        },
+        {
+          "name": "estimate_trip_budget",
+          "args": {
+            "budget_level": "luxury",
+            "days": 4,
+            "city": "Rome"
+          }
+        }
+      ],
+      "timestamp": "2026-08-02T22:53:58.273337+00:00",
+      "elapsed_ms": 768
+    },
+    {
+      "step": 1,
+      "node": "tools",
+      "input": "tool_call_id=7meOx6zd",
+      "output": "Rome: 24°C, Ясно (прогноз на 4 дн.)",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:53:58.278286+00:00",
+      "elapsed_ms": 772
+    },
+    {
+      "step": 1,
+      "node": "tools",
+      "input": "tool_call_id=Vcld9EuP",
+      "output": "Rome (history): Колізей, Форум, Пантеон",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:53:58.278316+00:00",
+      "elapsed_ms": 773
+    },
+    {
+      "step": 1,
+      "node": "tools",
+      "input": "tool_call_id=UTHIBQow",
+      "output": "Орієнтовний бюджет на 4 дн. у Rome (luxury): 36 000 UAH (без авіаквитків)",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:53:58.278329+00:00",
+      "elapsed_ms": 773
+    },
+    {
+      "step": 2,
+      "node": "agent",
+      "input": "Орієнтовний бюджет на 4 дн. у Rome (luxury): 36 000 UAH (без авіаквитків)",
+      "output": "Ось детальний план і корисна інформація для вашої поїздки до Рима на 4 дні у форматі **luxury**:\n\n### ☀️ Погода в Римі\nНа найближчі 4 дні в Римі очікується чудова погода:\n* **Температура:** близько 24°C\n* **Умови:** Ясно, сонячно. \nІдеальні умови для довгих прогулянок містом та огляду визначних пам'яток!\n\n### 🏛️ Історичні місця, які обов'язково варто подивитися\nДля поїздки в Рим найкраще почати з вічної класики:\n1. **Колізей** — величний символ Римської імперії, арена гладіаторських боїв.\n2. **Р",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:54:00.346235+00:00",
+      "elapsed_ms": 2840
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "total_steps": 5,
+  "total_time_ms": 1845,
+  "trajectory": [
+    {
+      "step": 1,
+      "node": "agent",
+      "input": "Скільки коштуватиме подорож у Париж на 5 днів у форматі 'mid' і скільки це в євро?",
+      "output": "tool_calls: [{'name': 'estimate_trip_budget', 'args': {'budget_level': 'mid', 'city': 'Paris', 'days': 5}}]",
+      "tool_calls": [
+        {
+          "name": "estimate_trip_budget",
+          "args": {
+            "budget_level": "mid",
+            "city": "Paris",
+            "days": 5
+          }
+        }
+      ],
+      "timestamp": "2026-08-02T22:53:56.275780+00:00",
+      "elapsed_ms": 615
+    },
+    {
+      "step": 1,
+      "node": "tools",
+      "input": "tool_call_id=P3icta3V",
+      "output": "Орієнтовний бюджет на 5 дн. у Paris (mid): 15 000 UAH (без авіаквитків)",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:53:56.278042+00:00",
+      "elapsed_ms": 618
+    },
+    {
+      "step": 2,
+      "node": "agent",
+      "input": "Орієнтовний бюджет на 5 дн. у Paris (mid): 15 000 UAH (без авіаквитків)",
+      "output": "tool_calls: [{'name': 'convert_currency', 'args': {'amount': 15000, 'to_currency': 'EUR', 'from_currency': 'UAH'}}]",
+      "tool_calls": [
+        {
+          "name": "convert_currency",
+          "args": {
+            "amount": 15000,
+            "to_currency": "EUR",
+            "from_currency": "UAH"
+          }
+        }
+      ],
+      "timestamp": "2026-08-02T22:53:56.814100+00:00",
+      "elapsed_ms": 1154
+    },
+    {
+      "step": 2,
+      "node": "tools",
+      "input": "tool_call_id=J0Zm8jp3",
+      "output": "15000.00 UAH ≈ 333.33 EUR",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:53:56.816936+00:00",
+      "elapsed_ms": 1157
+    },
+    {
+      "step": 3,
+      "node": "agent",
+      "input": "15000.00 UAH ≈ 333.33 EUR",
+      "output": "Орієнтовний бюджет для подорожі в Париж на 5 днів у середньому форматі (`mid`) складає приблизно **15 000 UAH** (це близько **333.33 EUR** за поточним курсом). \n\n*Зверніть увагу, що ця сума не включає вартість авіаквитків.*",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:53:57.504092+00:00",
+      "elapsed_ms": 1844
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "total_steps": 1,
+  "total_time_ms": 565,
+  "trajectory": [
+    {
+      "step": 1,
+      "node": "agent",
+      "input": "Яка столиця Австралії?",
+      "output": "Столиця Австралії — **Канберра** (Canberra).",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:54:00.912805+00:00",
+      "elapsed_ms": 564
+    }
+  ]
+}

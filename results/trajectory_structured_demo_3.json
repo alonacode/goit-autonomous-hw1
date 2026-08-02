@@ -1,0 +1,57 @@
+{
+  "total_steps": 4,
+  "total_time_ms": 2584,
+  "trajectory": [
+    {
+      "step": 1,
+      "node": "agent",
+      "input": "Що подивитися в Римі з історичних місць та яка там погода?",
+      "output": "tool_calls: [{'name': 'find_attractions', 'args': {'city': 'Rome', 'category': 'history'}}, {'name': 'get_weather', 'args': {'city': 'Rome', 'days': 3}}]",
+      "tool_calls": [
+        {
+          "name": "find_attractions",
+          "args": {
+            "city": "Rome",
+            "category": "history"
+          }
+        },
+        {
+          "name": "get_weather",
+          "args": {
+            "city": "Rome",
+            "days": 3
+          }
+        }
+      ],
+      "timestamp": "2026-08-02T23:33:43.900440+00:00",
+      "elapsed_ms": 579
+    },
+    {
+      "step": 1,
+      "node": "tools",
+      "input": "tool_call_id=VeAYvxR4",
+      "output": "Rome (history): Колізей, Форум, Пантеон",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T23:33:43.903909+00:00",
+      "elapsed_ms": 583
+    },
+    {
+      "step": 1,
+      "node": "tools",
+      "input": "tool_call_id=lvCD7WO0",
+      "output": "Rome: 24°C, Ясно (прогноз на 3 дн.)",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T23:33:43.903931+00:00",
+      "elapsed_ms": 583
+    },
+    {
+      "step": 2,
+      "node": "agent",
+      "input": "Rome: 24°C, Ясно (прогноз на 3 дн.)",
+      "output": "У Римі на вас чекає чудова погода: зараз там **24°C, ясно** (прогноз на найближчі дні). Це ідеальні умови для довгих піших прогулянок містом!\n\nЩодо історичних місць, обов'язково відвідайте:\n* **Колізей** — величний символ античної імперії.\n* **Римський форум** — серце політичного та громадського життя Стародавнього Риму.\n* **Пантеон** — унікальний давньоримський храм із найбільшим у світі неармованим бетонним куполом.\n\nЯкщо вам потрібна допомога з планом подорожі, бюджетом чи пошуком інших цікав",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T23:33:44.980569+00:00",
+      "elapsed_ms": 1660
+    }
+  ]
+}

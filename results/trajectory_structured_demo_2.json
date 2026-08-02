@@ -1,0 +1,42 @@
+{
+  "total_steps": 3,
+  "total_time_ms": 2008,
+  "trajectory": [
+    {
+      "step": 1,
+      "node": "agent",
+      "input": "Скільки коштуватиме подорож у Париж на 3 дні у форматі budget?",
+      "output": "tool_calls: [{'name': 'estimate_trip_budget', 'args': {'city': 'Paris', 'budget_level': 'budget', 'days': 3}}]",
+      "tool_calls": [
+        {
+          "name": "estimate_trip_budget",
+          "args": {
+            "city": "Paris",
+            "budget_level": "budget",
+            "days": 3
+          }
+        }
+      ],
+      "timestamp": "2026-08-02T23:33:41.908867+00:00",
+      "elapsed_ms": 597
+    },
+    {
+      "step": 1,
+      "node": "tools",
+      "input": "tool_call_id=5Cggg73m",
+      "output": "Орієнтовний бюджет на 3 дн. у Paris (budget): 3 600 UAH (без авіаквитків)",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T23:33:41.911819+00:00",
+      "elapsed_ms": 600
+    },
+    {
+      "step": 2,
+      "node": "agent",
+      "input": "Орієнтовний бюджет на 3 дн. у Paris (budget): 3 600 UAH (без авіаквитків)",
+      "output": "Орієнтовна вартість подорожі до **Парижа на 3 дні** в економному форматі (`budget`) становить **3 600 UAH** (це розрахунок без урахування авіаквитків). \n\nУ цю суму входять базові витрати на економне проживання, харчування та недорогі активності.",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T23:33:42.599797+00:00",
+      "elapsed_ms": 1288
+    }
+  ]
+}

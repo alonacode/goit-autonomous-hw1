@@ -1,0 +1,41 @@
+{
+  "total_steps": 3,
+  "total_time_ms": 584,
+  "trajectory": [
+    {
+      "step": 1,
+      "node": "agent",
+      "input": "Яка погода у Львові?",
+      "output": "tool_calls: [{'name': 'get_weather', 'args': {'city': 'Lviv', 'days': 3}}]",
+      "tool_calls": [
+        {
+          "name": "get_weather",
+          "args": {
+            "city": "Lviv",
+            "days": 3
+          }
+        }
+      ],
+      "timestamp": "2026-08-02T23:00:16.364538+00:00",
+      "elapsed_ms": 580
+    },
+    {
+      "step": 1,
+      "node": "tools",
+      "input": "tool_call_id=JaowBswS",
+      "output": "Lviv: 12°C, Дощ (прогноз на 3 дн.)",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T23:00:16.367320+00:00",
+      "elapsed_ms": 583
+    },
+    {
+      "step": 2,
+      "node": "agent",
+      "input": "Lviv: 12°C, Дощ (прогноз на 3 дн.)",
+      "output": "⏱️ Досягнуто тайм-аут виконання (0.01с). Повертаю часткову відповідь на основі 1 виконаних кроків.",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T23:00:16.367851+00:00",
+      "elapsed_ms": 583
+    }
+  ]
+}

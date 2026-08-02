@@ -1,0 +1,41 @@
+{
+  "total_steps": 3,
+  "total_time_ms": 1295,
+  "trajectory": [
+    {
+      "step": 1,
+      "node": "agent",
+      "input": "Яка погода у Києві?",
+      "output": "tool_calls: [{'name': 'get_weather', 'args': {'days': 1, 'city': 'Kyiv'}}]",
+      "tool_calls": [
+        {
+          "name": "get_weather",
+          "args": {
+            "days": 1,
+            "city": "Kyiv"
+          }
+        }
+      ],
+      "timestamp": "2026-08-02T22:53:53.819075+00:00",
+      "elapsed_ms": 677
+    },
+    {
+      "step": 1,
+      "node": "tools",
+      "input": "tool_call_id=WoznsAUf",
+      "output": "Kyiv: 15°C, Хмарно (прогноз на 1 дн.)",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:53:53.822276+00:00",
+      "elapsed_ms": 680
+    },
+    {
+      "step": 2,
+      "node": "agent",
+      "input": "Kyiv: 15°C, Хмарно (прогноз на 1 дн.)",
+      "output": "У Києві зараз температура становить 15°C, хмарно.",
+      "tool_calls": [],
+      "timestamp": "2026-08-02T22:53:54.435711+00:00",
+      "elapsed_ms": 1293
+    }
+  ]
+}
